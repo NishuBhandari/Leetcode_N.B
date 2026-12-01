@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0016-3sum-closest) |
+| [0039-combination-sum](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0039-combination-sum) |
 ## Two Pointers
 |  |
 | ------- |
@@ -29,4 +30,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0012-integer-to-roman) |
+## Backtracking
+|  |
+| ------- |
+| [0039-combination-sum](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0039-combination-sum) |
 <!---LeetCode Topics End-->

@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0016-3sum-closest) |
+| [0061-rotate-list](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0061-rotate-list) |
 ## Sorting
 |  |
 | ------- |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0021-merge-two-sorted-lists) |
+| [0061-rotate-list](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0061-rotate-list) |
 ## Recursion
 |  |
 | ------- |

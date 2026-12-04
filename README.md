@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0016-3sum-closest) |
 | [0039-combination-sum](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0039-combination-sum) |
 | [0075-sort-colors](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0075-sort-colors) |
+| [0485-max-consecutive-ones](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0485-max-consecutive-ones) |
 ## Two Pointers
 |  |
 | ------- |

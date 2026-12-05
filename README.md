@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0287-find-the-duplicate-number) |
 | [0414-third-maximum-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0485-max-consecutive-ones) |
 | [1920-build-array-from-permutation](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1920-build-array-from-permutation) |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0061-rotate-list](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0075-sort-colors) |
+| [0287-find-the-duplicate-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0344-reverse-string) |
 ## Sorting
 |  |
@@ -92,8 +94,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0287-find-the-duplicate-number) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0287-find-the-duplicate-number) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->

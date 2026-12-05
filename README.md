@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0039-combination-sum](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0039-combination-sum) |
 | [0075-sort-colors](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0169-majority-element) |
 | [0414-third-maximum-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0485-max-consecutive-ones) |
 | [1920-build-array-from-permutation](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1920-build-array-from-permutation) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0016-3sum-closest) |
 | [0075-sort-colors](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0075-sort-colors) |
 | [0147-insertion-sort-list](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0147-insertion-sort-list) |
+| [0169-majority-element](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0169-majority-element) |
 | [0414-third-maximum-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0414-third-maximum-number) |
 ## String
 |  |
@@ -39,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0012-integer-to-roman) |
+| [0169-majority-element](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0169-majority-element) |
 ## Math
 |  |
 | ------- |
@@ -69,4 +72,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1920-build-array-from-permutation) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->

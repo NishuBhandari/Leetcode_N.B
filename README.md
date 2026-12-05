@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0039-combination-sum) |
 | [0075-sort-colors](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0075-sort-colors) |
 | [0485-max-consecutive-ones](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0485-max-consecutive-ones) |
+| [1920-build-array-from-permutation](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1920-build-array-from-permutation) |
 ## Two Pointers
 |  |
 | ------- |
@@ -58,4 +59,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0075-sort-colors) |
+## Simulation
+|  |
+| ------- |
+| [1920-build-array-from-permutation](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1920-build-array-from-permutation) |
 <!---LeetCode Topics End-->

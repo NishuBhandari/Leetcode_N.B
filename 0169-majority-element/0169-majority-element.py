@@ -1,6 +1,6 @@
 class Solution:
     def majorityElement(self, nums):
-        candidate = None
+        candidate = 0
         count = 0
 
         for i in nums:

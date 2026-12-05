@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0016-3sum-closest) |
 | [0061-rotate-list](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0075-sort-colors) |
+| [0344-reverse-string](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0344-reverse-string) |
 ## Sorting
 |  |
 | ------- |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0006-zigzag-conversion](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0006-zigzag-conversion) |
 | [0012-integer-to-roman](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0012-integer-to-roman) |
+| [0344-reverse-string](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0344-reverse-string) |
 ## Hash Table
 |  |
 | ------- |

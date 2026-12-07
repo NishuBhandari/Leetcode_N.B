@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0039-combination-sum) |
 | [0075-sort-colors](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0169-majority-element) |
+| [0238-product-of-array-except-self](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0303-range-sum-query-immutable) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0303-range-sum-query-immutable) |
 | [0724-find-pivot-index](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->

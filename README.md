@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0303-range-sum-query-immutable](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0303-range-sum-query-immutable) |
 | [0414-third-maximum-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0485-max-consecutive-ones) |
+| [0560-subarray-sum-equals-k](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0724-find-pivot-index) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1920-build-array-from-permutation](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1920-build-array-from-permutation) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0012-integer-to-roman) |
 | [0169-majority-element](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0268-missing-number) |
+| [0560-subarray-sum-equals-k](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0560-subarray-sum-equals-k) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1636-sort-array-by-increasing-frequency) |
 ## Math
 |  |
@@ -123,5 +125,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0303-range-sum-query-immutable) |
+| [0560-subarray-sum-equals-k](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->

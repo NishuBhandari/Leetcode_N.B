@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0039-combination-sum](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0039-combination-sum) |
 | [0075-sort-colors](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0075-sort-colors) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0169-majority-element) |
 | [0238-product-of-array-except-self](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0268-missing-number) |
@@ -129,4 +130,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0303-range-sum-query-immutable](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0724-find-pivot-index) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->

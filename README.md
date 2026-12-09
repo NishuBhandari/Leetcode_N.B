@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0012-integer-to-roman) |
 | [0169-majority-element](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0268-missing-number) |

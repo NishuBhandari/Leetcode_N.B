@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0012-integer-to-roman) |
+| [0069-sqrtx](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0268-missing-number) |
 ## Backtracking
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0704-binary-search) |
@@ -154,4 +156,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->

@@ -15,7 +15,6 @@ class Solution:
             else:
                 right = mid - 1
 
-        # left = 0
         right = len(nums) - 1
         last = -1
 

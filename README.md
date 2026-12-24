@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0367-valid-perfect-square) |
 ## Backtracking
 |  |
@@ -205,4 +206,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0410-split-array-largest-sum) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->

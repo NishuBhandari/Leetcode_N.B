@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0303-range-sum-query-immutable) |
+| [0410-split-array-largest-sum](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0410-split-array-largest-sum) |
 | [0414-third-maximum-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0540-single-element-in-a-sorted-array) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0278-first-bad-version](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0287-find-the-duplicate-number) |
 | [0367-valid-perfect-square](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0367-valid-perfect-square) |
+| [0410-split-array-largest-sum](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0704-binary-search) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -176,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0303-range-sum-query-immutable) |
+| [0410-split-array-largest-sum](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0724-find-pivot-index) |
 ## Dynamic Programming
@@ -183,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0410-split-array-largest-sum](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0410-split-array-largest-sum) |
 | [2262-total-appeal-of-a-string](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/2262-total-appeal-of-a-string) |
 ## Newton's Method
 |  |
@@ -199,5 +203,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0410-split-array-largest-sum) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->

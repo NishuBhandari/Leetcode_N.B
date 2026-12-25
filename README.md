@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0367-valid-perfect-square) |
+| [0672-bulb-switcher-ii](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0672-bulb-switcher-ii) |
 ## Backtracking
 |  |
 | ------- |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0672-bulb-switcher-ii) |
 ## Pigeonhole Principle
 |  |
 | ------- |
@@ -220,4 +222,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1095-find-in-mountain-array](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1095-find-in-mountain-array) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->

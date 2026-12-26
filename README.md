@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1920-build-array-from-permutation](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1920-build-array-from-permutation) |
+| [3842-toggle-light-bulbs](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0977-squares-of-a-sorted-array) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1636-sort-array-by-increasing-frequency) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1636-sort-array-by-increasing-frequency](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2262-total-appeal-of-a-string](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -126,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1920-build-array-from-permutation) |
+| [3842-toggle-light-bulbs](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |

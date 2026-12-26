@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1920-build-array-from-permutation](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1920-build-array-from-permutation) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [3842-toggle-light-bulbs](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0344-reverse-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0977-squares-of-a-sorted-array) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Sorting
 |  |
 | ------- |
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0414-third-maximum-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0977-squares-of-a-sorted-array) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1636-sort-array-by-increasing-frequency) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/3842-toggle-light-bulbs) |
 ## String
@@ -166,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1095-find-in-mountain-array](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1095-find-in-mountain-array) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Bit Manipulation
 |  |
 | ------- |

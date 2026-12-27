@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0344-reverse-string) |
 | [2262-total-appeal-of-a-string](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0367-valid-perfect-square) |
 | [0672-bulb-switcher-ii](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0672-bulb-switcher-ii) |
+| [3894-traffic-signal-color](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/3894-traffic-signal-color) |
 ## Backtracking
 |  |
 | ------- |
@@ -135,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1920-build-array-from-permutation) |
 | [3842-toggle-light-bulbs](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |

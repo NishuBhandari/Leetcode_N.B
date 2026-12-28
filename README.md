@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1920-build-array-from-permutation](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1920-build-array-from-permutation) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [3842-toggle-light-bulbs](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Two Pointers
 |  |
 | ------- |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0724-find-pivot-index) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Dynamic Programming
 |  |
 | ------- |

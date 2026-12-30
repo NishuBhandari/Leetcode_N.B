@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1920-build-array-from-permutation](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1920-build-array-from-permutation) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [3842-toggle-light-bulbs](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0006-zigzag-conversion](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0006-zigzag-conversion) |
 | [0012-integer-to-roman](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0012-integer-to-roman) |
 | [0344-reverse-string](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0344-reverse-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/3894-traffic-signal-color) |
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0560-subarray-sum-equals-k) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/1636-sort-array-by-increasing-frequency) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/3842-toggle-light-bulbs) |
@@ -151,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/0169-majority-element) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NishuBhandari/Leetcode_N.B/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
